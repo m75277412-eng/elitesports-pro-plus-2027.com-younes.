@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>✅ تم الإرسال بنجاح</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ✅ تم حذف رابط الصورة الغلط -->
+    <link rel="stylesheet" href="css/success.css" />
+  </head>
+  <body>
+    <div class="success-container">
+      <div class="success-icon">✅</div>
+      <h1>تم الإرسال بنجاح!</h1>
+      <p>شكراً لتواصلك مع EliteSports Pro</p>
+      <p class="sub-text">سنقوم بالرد عليك في أقرب وقت ممكن</p>
+
+      <div class="buttons">
+        <a href="contact.html" class="btn btn-primary"
+          >🔙 العودة لصفحة التواصل</a
+        >
+        <a href="index.html" class="btn btn-secondary">🏠 الصفحة الرئيسية</a>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        setTimeout(() => {
+          /* 🎨 Theme Studio - غير المكان هنا */
+          const ts = document.getElementById("tsTrigger");
+          if (ts) {
+            ts.style.top = "auto";
+            ts.style.bottom = "20px";
+            ts.style.right = "20px";
+            ts.style.left = "auto";
+            ts.style.transform = "none";
+          }
+
+          /* 🤖 المساعد - غير المكان هنا */
+          const assistant = document.querySelector(".assistant-toggle");
+          if (assistant) {
+            assistant.style.top = "auto";
+            assistant.style.bottom = "25px";
+            assistant.style.left = "25px";
+            assistant.style.right = "auto";
+          }
+
+          /* 🔇 كتم الصوت - غير المكان هنا */
+          const sound = document.getElementById("fwSoundToggle");
+          if (sound) {
+            sound.style.top = "20px";
+            sound.style.bottom = "auto";
+            sound.style.left = "20px";
+            sound.style.right = "auto";
+          }
+
+          /* 🌙 النايت مود - غير المكان هنا */
+          const theme = document.getElementById("esp-theme-switch");
+          if (theme) {
+            theme.style.top = "20px";
+            theme.style.bottom = "auto";
+            theme.style.right = "20px";
+            theme.style.left = "auto";
+            theme.style.transform = "none";
+          }
+
+          /* 🌞 السطوع - غير المكان هنا */
+          const brightness = document.querySelector(".brightness-control");
+          if (brightness) {
+            brightness.style.top = "50%";
+            brightness.style.bottom = "auto";
+            brightness.style.left = "20px";
+            brightness.style.right = "auto";
+            brightness.style.transform = "translateY(-50%)";
+          }
+
+          /* ⚙️ الإعدادات - غير المكان هنا */
+          const admin = document.getElementById("apTrigger");
+          if (admin) {
+            admin.style.top = "auto";
+            admin.style.bottom = "20px";
+            admin.style.right = "20px";
+            admin.style.left = "auto";
+            admin.style.transform = "none";
+          }
+        }, 500);
+      });
+    </script>
+    <script src="javascript/enhancements.js"></script>
+    <script src="javascript/global-bg.js"></script>
+    <script src="javascript/admin-panel.js"></script>
+  </body>
+</html>
